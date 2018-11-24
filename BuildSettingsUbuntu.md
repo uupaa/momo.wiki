@@ -23,9 +23,6 @@ sudo apt install -y git make curl
 
 Docker CE x86版をインストールします。
 
-> via: https://docs.docker.com/install/linux/docker-ce/ubuntu/  
-> via: https://qiita.com/tkyonezu/items/0f6da57eb2d823d2611d
-
 ```sh
 sudo apt remove docker docker-engine docker.io
 sudo apt update
@@ -35,6 +32,10 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 sudo apt update
 sudo apt install -y docker-ce
 ```
+
+> via: [Get Docker CE for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)  
+> via: [Ubuntuにdockerをインストールする](https://qiita.com/tkyonezu/items/0f6da57eb2d823d2611d)
+
 
 Ubuntu では docker の実行には root 権限が必要です。 `docker ps` を実行すると `Got permission denied...` とエラーが表示される事になります。
 
@@ -53,6 +54,8 @@ sudo service docker restart
 # 動作確認
 docker ps
 ```
+
+> via: [dockerコマンド実行時の「Got permission denied while trying to connect to the Docker daemon socket」](https://tech.librastudio.co.jp/index.php/2018/07/14/post-1924/)
 
 一連のコマンド実行後にも同じエラーが表示される場合は、一度再起動してください。
 
