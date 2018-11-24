@@ -1,4 +1,4 @@
 [Overview](Home)
 
-- Setup
-  - [Ubuntu](Ubuntu)
+- Build Settings
+  - [Ubuntu](BuildSettingsUbuntu)
