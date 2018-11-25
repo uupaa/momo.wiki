@@ -1,7 +1,6 @@
 ```sh
 $ lscpu
 
-uupaa@UbuntuBuild:~$ lscpu
 アーキテクチャ:                      x86_64
 CPU 操作モード:                      32-bit, 64-bit
 バイト順序:                          Little Endian
