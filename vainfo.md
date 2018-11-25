@@ -1,8 +1,6 @@
 
-
-`sudo apt install vainfo`
-
 ```sh
+$ sudo apt install vainfo
 $ vainfo
 
 libva info: VA-API version 1.1.0
