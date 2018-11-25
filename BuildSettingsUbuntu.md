@@ -76,3 +76,7 @@ git clone --recursive https://github.com/uupaa/momo.git
 cd momo/build
 make x86_64
 ```
+
+# vainfo
+
+[vainfo](vainfo) コマンドを実行し、QSVが利用可能かどうかを確認します。
