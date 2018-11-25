@@ -2,3 +2,5 @@
 
 - Build Settings
   - [Ubuntu](BuildSettingsUbuntu)
+
+- [vainfo](vainfo)
