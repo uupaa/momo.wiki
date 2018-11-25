@@ -4,3 +4,4 @@
   - [Ubuntu](BuildSettingsUbuntu)
 
 - [vainfo](vainfo)
+- [lscpu](lscpu)
